@@ -75,14 +75,17 @@ body {
   border: none;
   font-weight: bold;
   padding: 10px 24px;
-  border-radius: 6px;
+  border-radius: 25px;
   transition: all 0.3s ease;
 }
 
 .btn-alltec:hover {
   background-color: #ffb871;
   color: var(--blanco-alltec);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(247, 147, 30, 0.35);
 }
+
 
 /* ===================================================
    2. SECCIÓN BANNER (HERO)
